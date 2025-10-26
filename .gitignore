@@ -1,0 +1,38 @@
+# K-Sim cloned repository (managed separately)
+ksim/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+training.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+env/
+ENV/
+
+# Temporary test files
+test_walking.py
+walking_fixed.py
+
+# JAX cache
+.cache/
