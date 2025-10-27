@@ -1,0 +1,36 @@
+# K-Sim Experiments - Requirements
+# Python 3.10+ required
+
+# JAX with CUDA Support (RTX 4090 - CUDA 12)
+jax[cuda12]>=0.8.0
+nvidia-cudnn-cu12>=9.14.0
+
+# MuJoCo Physics Simulation
+mujoco>=3.3.7
+mujoco-mjx>=3.3.7
+
+# Machine Learning & Optimization
+optax>=0.2.6
+xax>=0.4.4
+equinox>=0.13.2
+
+# Scientific Computing
+numpy
+scipy
+matplotlib
+
+# Utilities
+tqdm
+tabulate
+mediapy
+
+# K-Scale Tools
+kscale
+kmv  # K-Scale Model Viewer
+
+# Motion Capture & Graphics
+bvhio
+pyglm
+
+# Development & Testing (optional)
+pytest
