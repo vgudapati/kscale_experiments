@@ -36,9 +36,9 @@ _original_render_trajectory_video = RLTask.render_trajectory_video
 def save_trajectory_data(self, trajectory, markers, viewer, target_fps=None):
     """Save trajectory data to disk for offline visualization."""
     try:
-        # Get artifacts directory from config
-        artifacts_dir = Path(self.config.artifacts_dir)
-        trajectories_dir = artifacts_dir / "trajectories"
+        # Get experiment directory from xax.Task
+        exp_dir = Path(self.exp_dir)
+        trajectories_dir = exp_dir / "trajectories"
         trajectories_dir.mkdir(parents=True, exist_ok=True)
 
         # Create trajectory filename with step number
